@@ -1,7 +1,6 @@
 
 **Module de détection Ultrason : HC-SR04**
 
-
 ![](https://static.generation-robots.com/1491/capteur-sonar-ultrasons-ping-de-parallax.jpg)
 
 
@@ -24,21 +23,15 @@ Il possède 4 broches de connexion :
 Voici les comment se branche ce capteur :
 
 
-
-
-
-
-
-
-
-
-
+![](https://github.com/thomasbastide/Fais-ton-Robot/blob/master/capteur_ultrason/sonar_arduino.jpg)
 
 
 Voici un code Arduino pour utiliser ce capteur :
-/* Constantes pour les broches */
-const byte TRIGGER_PIN = 2; // Broche TRIGGER
-const byte ECHO_PIN = 3;    // Broche ECHO
+ /* Constantes pour les broches */
+const byte TRIGGER_PIN = 2; 
+// Broche TRIGGER
+const byte ECHO_PIN = 3;    
+// Broche ECHO
  
 /* Constantes pour le timeout */
 const unsigned long MEASURE_TIMEOUT = 25000UL; // 25ms = ~8m à 340m/s
